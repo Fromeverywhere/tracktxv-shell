@@ -2,7 +2,7 @@
 # 直接拉公开镜像运行；TXV_WEBHOOK_URL 等密钥通过环境变量注入，不写死。
 services:
   tracktxv:
-    image: fromeverywhere/tracktxv:0.4
+    image: fromeverywhere/tracktxv:0.4.3
     container_name: tracktxv
     restart: unless-stopped
     ports:
